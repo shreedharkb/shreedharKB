@@ -63,6 +63,6 @@
 ### /connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/shreedharkb)
-[![Portfolio](https://img.shields.io/badge/shreedhar--devfolio-000000?style=flat-square&logo=vercel&logoColor=white)](https://shreedhar-devfolio.vercel.app)
+[![Portfolio](https://img.shields.io/badge/shreedharkb.dev-000000?style=flat-square&logo=vercel&logoColor=white)](https://shreedharkb.dev)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/shreedharkb)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:shreedharkb4@gmail.com)
