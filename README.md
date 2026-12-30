@@ -6,7 +6,7 @@
 
 ---
 
-## About Me
+## /about-me
 
 > B.Tech CSE student at **IIIT Dharwad** focused on AI application development and backend engineering.  
 > Building RAG pipelines, agentic AI systems, and full-stack products — from backend architecture to user-facing applications.
@@ -14,15 +14,15 @@
 - Currently exploring: **Agentic AI · RAG Optimisation · Reliable AI Systems**
 - Recently built: **[LexFind](https://github.com/shreedharkb/LexFind) · [Speechify](https://github.com/shreedharkb/Speechify) · [FinOS](https://github.com/shreedharkb/FinOS)**
 - Focus: **Applied AI · Backend Architecture · FastAPI · Retrieval Systems**
-- Portfolio: **[shreedhar.vercel.app](https://shreedhar.vercel.app)**
+- Portfolio: **[shreedhar-devfolio.vercel.app](https://shreedhar-devfolio.vercel.app/)**
 
 ---
 
-## Connect With Me
+## /connect
 
 <a href="https://www.linkedin.com/in/shreedharkb"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://github.com/shreedharkb"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://shreedhar.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://shreedhar-devfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 <a href="mailto:shreedharkb4@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
 
 <p>
@@ -31,7 +31,7 @@
 
 ---
 
-## Tech Stack
+## /tech-stack
 
 ### AI & LLM
 ![RAG Pipelines](https://img.shields.io/badge/RAG_Pipelines-FF6B35?style=flat&logo=databricks&logoColor=white)
