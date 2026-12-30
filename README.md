@@ -25,41 +25,42 @@
 <a href="https://shreedhar-devfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 <a href="mailto:shreedharkb4@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
 
-<p>
-  <img src="https://komarev.com/ghpvc/?username=shreedharkb&style=flat&color=0e75b6" alt="Profile views" />
-</p>
-
 ---
 
 ## /tech-stack
 
-### AI & LLM
-![RAG Pipelines](https://img.shields.io/badge/RAG_Pipelines-FF6B35?style=flat&logo=databricks&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=flat&logo=google&logoColor=white)
-![Sentence-BERT](https://img.shields.io/badge/Sentence--BERT-FFD21E?style=flat&logo=huggingface&logoColor=black)
-![Qdrant](https://img.shields.io/badge/Qdrant-EA227F?style=flat&logo=qdrant&logoColor=white)
+###  AI & LLM
+![RAG Pipelines](https://img.shields.io/badge/RAG_Pipelines-FF6B35?style=flat-square)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square)
+![Gemini API](https://img.shields.io/badge/Gemini_API-4285F4?style=flat-square)
+![Sentence Transformers](https://img.shields.io/badge/Sentence_Transformers-FFD21E?style=flat-square)
 
-### Backend & APIs
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+###  Web & Backend
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square)
+![REST APIs](https://img.shields.io/badge/REST_APIs-58A6FF?style=flat-square)
 
-### Databases & Storage
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
-![Qdrant](https://img.shields.io/badge/Qdrant-EA227F?style=flat&logo=qdrant&logoColor=white)
+###  Databases & Storage
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square)
+![Vector Databases](https://img.shields.io/badge/Vector_Databases-FF6B35?style=flat-square)
 
-### Infrastructure & Delivery
-![Azure](https://img.shields.io/badge/Azure-0089D6?style=flat&logo=microsoftazure&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24932?style=flat&logo=jenkins&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+###  Cloud & DevOps
+![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square)
 
-### Tools
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
+###  Tools
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square)
+![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat-square)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square)
